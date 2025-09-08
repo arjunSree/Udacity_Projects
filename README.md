@@ -23,6 +23,7 @@ To run code in "Create Your Own Image Classifer" or "Use a Pre-Trained Image Cla
 	* ast
 
 ## Create Your Own Image Classifier
+Classifier for 102 Species of Flowers. Requires an image folder in the same directory split between **train**, **test**, **valid** subfolders. Images must contain in their filenames the true classification of the flower.
 
 ### Part 1 Development Notebook
 Requires Jupyter Notebook to run. Contains development code of the neural network model built for image classification of 102 species of flowers.
