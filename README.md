@@ -28,7 +28,9 @@ To run code in "Create Your Own Image Classifer" or "Use a Pre-Trained Image Cla
 Requires Jupyter Notebook to run. Contains development code of the neural network model built for image classification of 102 species of flowers.
 
 ### Part 2 Command-Line Application
-Using two pre-trained image architectures (resnet101 and vgg11), train a set of flowers image to classify between 102 species of flowers. To train model, run the _train.py_ script. To classify a flower image, run the _predict.py_ script. **Note:** To run the **predict.py** script, you will need a .json file that maps the4 categories to string names.
+Using two pre-trained image architectures (resnet101 and vgg11), train a set of flowers image to classify between 102 species of flowers. To train model, run the _train.py_ script. To classify a flower image, run the _predict.py_ script. 
+
+**Note:** To run the **predict.py** script, you will need a .json file that maps the4 categories to string names. For more information on command line arguments you can use, please refer to the _NN_functions.py_.
 
 * Examples To Run Program:
 	`train.py --arch 'resnet101'  --epochs 50 --gpu`
