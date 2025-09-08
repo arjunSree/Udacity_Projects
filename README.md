@@ -31,8 +31,11 @@ Using two pre-trained image architectures (resnet101 and vgg11), train a set of 
 **Note:** To run the **predict.py** script, you will need a .json file that maps the4 categories to string names. For more information on command line arguments you can use, please refer to the _NN_functions.py_.
 
 * Examples To Run Program:
-	`train.py --arch 'resnet101'  --epochs 50 --gpu`
-	`predict.py path_to_image --category_names cat_to_name.json --arch 'vgg11' --gpu`
+	```
+	train.py --arch 'resnet101'  --epochs 50 --gpu
+	
+	predict.py path_to_image --category_names cat_to_name.json --arch 'vgg11' --gpu
+	```
 
 ## Use a Pre-Trained Image Classifier to Identify Dog Breeds
 Code developed from Udacity template provided in the course. Runs on the command-line.
