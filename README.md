@@ -36,5 +36,8 @@ Using two pre-trained image architectures (resnet101 and vgg11), train a set of 
 	`train.py --arch 'resnet101'  --epochs 50 --gpu`
 	`predict.py path_to_image --category_names cat_to_name.json --arch 'vgg11' --gpu`
 
+## Use a Pre-Trained Image Classifier to Identify Dog Breeds
+Code developed from Udacity template provided in the course. Runs on the command-line.
+
 ## Usage Information
 This project is displayed on GitHub to demonstrate skills developed from the Udacity Course. If you are completing the "AI Programming in Python" course from Udacity, you must write your own code, but feel free to use this work to compare and contrast your work!
