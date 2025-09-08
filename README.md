@@ -7,14 +7,11 @@ To run code in "Create Your Own Image Classifer" or "Use a Pre-Trained Image Cla
 * PyTorch
 	* torch
 	* torchvision
-
 * Numpy
 	* numpy
-
 * Image Processing/Output
 	* PIL
 	* matplotlib.pyplot
-
 * Other
 	* collections
 	* json
